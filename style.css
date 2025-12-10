@@ -1,0 +1,27 @@
+body {
+    background-color: antiquewhite;
+}
+
+#tarolo {
+    background-color: bisque;
+    color: rgb(82, 122, 109);
+    width: 80%;
+    max-width: 800px;
+    margin: auto;
+    padding: 10px;
+}
+
+#menu a {
+    color: rgb(6, 75, 136);
+    text-decoration: none;
+    border: 1px solid blue;
+    margin: 10px;
+    padding: 5px 10px 5px 10px;
+    background-color: brown;
+    border-radius: 10px;
+}
+
+#menu a:hover {
+    color: chocolate;
+    background-color: greenyellow;
+}
